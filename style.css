@@ -1,0 +1,26 @@
+body{
+    background-image: linear-gradient(to top left ,pink,blue,orange);
+    background-repeat: no-repeat;
+    height: 937px;
+}
+
+.container{
+    background-color: rgba(0, 255, 255, 0.226);
+    position: absolute;
+    margin-top: 200px;
+    margin-left: 500px;
+    padding: 100px;
+
+    
+    
+}
+input, select, textarea{
+    padding: 8px 30px 8px 30px;
+border-radius: 5px;
+border-style: solid;
+ 
+}
+button{
+    margin-left: 60px;
+    padding: 2px 15px 2px 15px;
+}
